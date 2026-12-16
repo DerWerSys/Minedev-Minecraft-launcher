@@ -1,9 +1,8 @@
 {
-  "version": "0.6.1",
-  "notes": "Исправлены фильтры и переключение источников в каталоге Modrinth и CurseForge.",
-  "url": "https://pomf2.lain.la/f/ipgpmw7c.txt",
-  "encoding": "base64",
-  "sha256": "39f92df9d8114e0d8042d298d790fd2a7f3694388a5a6aff6a3905d393d70292",
-  "size": 3604072,
+  "version": "0.6.2",
+  "notes": "Скачивание конкретных версий из каталога, кнопка «Больше» и новый адрес обновлений GitHub.",
+  "url": "https://raw.githubusercontent.com/DerWerSys/Minedev-Minecraft-launcher/main/Minedev-Setup-0.6.2.exe",
+  "sha256": "6b6fff89b193d2a3e92ba81867541c1deb3ce3ebb616ffa7be71e2b2720d4bac",
+  "size": 3605090,
   "mandatory": false
 }
